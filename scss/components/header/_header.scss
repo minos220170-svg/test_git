@@ -1,0 +1,23 @@
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    background-color: #1f1f1f;
+    nav{
+        display: flex;
+        justify-content: center;
+        ul {
+            display: flex;
+            justify-content: center;
+            li {
+                a{
+                    color: red;
+                    font-size: 20px;
+                }
+            }
+
+        }
+        
+}
+
+}
